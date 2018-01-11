@@ -14,11 +14,17 @@
 - [ ] TRRS Jack(イヤホンのジャック)
 - [ ] TRRS Cable
 
-## ケース
+## 外装
 
-最終的には3Dプリントとかで仕上げたいが試作するためにどうするか
+- [ ] ケース
+  * 最終的には3Dプリントとかで仕上げたいが試作するためにどうするか
+- [ ] キーキャップ
+  * キーピッチをちょっと狭くしたいので、既製品を頑張って探すか、自分で作る必要がある
+  * キーピッチにこだわらなければ探せば色々ありそう
 
-## キーキャップ
+## 参考
 
-キーピッチをちょっと狭くしたいので、既製品を頑張って探すか、自分で作る必要がある。
-キーピッチにこだわらなければ探せば色々ありそう。
+- [lets\-split\-guide/assembly\.md at master · nicinabox/lets\-split\-guide](https://github.com/nicinabox/lets-split-guide/blob/master/assembly.md#parts)
+- [Let's Splitキーボードを作る道（極貧パーツ購入編） \- めでブロ](https://medeblogdayo.blogspot.jp/2017/07/lets-split.html)
+- [Let's Split\(レツプリ\)を作った \- ゆにログ](http://unilog.hatenablog.com/entry/2017/09/17/072741)
+
